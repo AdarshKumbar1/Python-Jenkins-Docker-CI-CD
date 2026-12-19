@@ -70,7 +70,15 @@ Python-Jenkins-Docker-CI-CD/
 
 ├── requirements.txt
 
-└── tests/
+├── tests/
+
+└── screenshots/
+
+&#x20;   ├── jenkins-pipeline-success.png
+
+&#x20;   ├── jenkins-console-output.png
+
+&#x20;   └── python-jenkins-docker-architecture.png
 
 ```
 
@@ -156,20 +164,6 @@ The Jenkins distributed execution setup and pipeline configuration were adapted 
 
 Successfully executed a Python CI/CD pipeline on a remote AWS EC2 Jenkins worker, including code checkout, compilation, testing and Docker container execution.
 
-\## Project Screenshots
-
-
-
-\### Jenkins Pipeline Execution
-
-!\[Jenkins Pipeline](screenshots/jenkins-pipeline-success.png)
-
-
-
-\### Jenkins Console Output
-
-!\[Jenkins Console Output](screenshots/jenkins-console-output.png)
-
 
 
 \## Project Screenshots
@@ -178,11 +172,15 @@ Successfully executed a Python CI/CD pipeline on a remote AWS EC2 Jenkins worker
 
 \### Jenkins Pipeline Execution
 
+
+
 !\[Jenkins Pipeline](screenshots/jenkins-pipeline-success.png)
 
 
 
 \### Jenkins Console Output
+
+
 
 !\[Jenkins Console Output](screenshots/jenkins-console-output.png)
 
