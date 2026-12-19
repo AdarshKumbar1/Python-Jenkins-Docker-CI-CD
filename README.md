@@ -186,3 +186,11 @@ Successfully executed a Python CI/CD pipeline on a remote AWS EC2 Jenkins worker
 
 !\[Jenkins Console Output](screenshots/jenkins-console-output.png)
 
+
+
+\## CI/CD Architecture
+
+
+
+!\[Python Jenkins Docker CI/CD Architecture](screenshots/python-jenkins-docker-architecture.png)
+
