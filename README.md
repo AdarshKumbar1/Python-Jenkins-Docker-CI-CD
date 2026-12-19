@@ -156,5 +156,33 @@ The Jenkins distributed execution setup and pipeline configuration were adapted 
 
 Successfully executed a Python CI/CD pipeline on a remote AWS EC2 Jenkins worker, including code checkout, compilation, testing and Docker container execution.
 
+\## Project Screenshots
 
+
+
+\### Jenkins Pipeline Execution
+
+!\[Jenkins Pipeline](screenshots/jenkins-pipeline-success.png)
+
+
+
+\### Jenkins Console Output
+
+!\[Jenkins Console Output](screenshots/jenkins-console-output.png)
+
+
+
+\## Project Screenshots
+
+
+
+\### Jenkins Pipeline Execution
+
+!\[Jenkins Pipeline](screenshots/jenkins-pipeline-success.png)
+
+
+
+\### Jenkins Console Output
+
+!\[Jenkins Console Output](screenshots/jenkins-console-output.png)
 
